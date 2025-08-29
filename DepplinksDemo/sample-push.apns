@@ -1,0 +1,14 @@
+
+{
+    "Simulator Target Bundle": "com.chanoktrue.DepplinksDemo",
+    "aps": {
+        "alert": {
+            "title": "Testing push notificaton",
+            "body": "Subscirbe to the channel"
+        }
+    },
+    "deeplink": "testingDeeplinks://dog/9"
+}
+
+
+
